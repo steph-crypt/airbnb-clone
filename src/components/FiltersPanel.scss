@@ -1,0 +1,105 @@
+@use '../styles/variables' as *;
+
+.filters {
+  background: $bg;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: 1.25rem;
+  height: fit-content;
+  position: sticky;
+  top: 5rem;
+}
+
+.filters__title {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.filters__group {
+  margin-bottom: 1.25rem;
+}
+
+.filters__label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: $text;
+}
+
+.filters__select {
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid $border;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: $bg;
+}
+
+.filters__row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+
+  input[type='range'] {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+}
+
+.filters__value {
+  font-size: 0.85rem;
+  color: $text-muted;
+  justify-self: end;
+}
+
+.filters__fieldset {
+  border: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.filters__check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+
+  input {
+    width: 1.1rem;
+    height: 1.1rem;
+    accent-color: $brand;
+  }
+}
+
+.filters__reset {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px dashed $border;
+  background: $bg-soft;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: $text-muted;
+
+  &:hover {
+    border-color: $brand;
+    color: $brand;
+  }
+}
+
+.filters__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

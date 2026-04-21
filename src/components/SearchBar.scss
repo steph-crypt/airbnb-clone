@@ -1,0 +1,32 @@
+@use '../styles/variables' as *;
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: $bg;
+  border: 1px solid $border;
+  border-radius: $radius-pill;
+  padding: 0.65rem 1rem;
+  box-shadow: $shadow;
+  max-width: 560px;
+  width: 100%;
+}
+
+.search-bar__icon {
+  opacity: 0.6;
+  font-size: 1rem;
+}
+
+.search-bar__input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  outline: none;
+  min-width: 0;
+
+  &::placeholder {
+    color: $text-muted;
+  }
+}

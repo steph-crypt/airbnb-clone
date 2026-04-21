@@ -1,0 +1,69 @@
+@use '../styles/variables' as *;
+
+.home__hero {
+  background: linear-gradient(135deg, #fff5f6 0%, #fff 50%, #f0f9ff 100%);
+  border-bottom: 1px solid $border;
+  padding: 2rem 0 2.5rem;
+}
+
+.home__hero-inner {
+  @include container;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+}
+
+.home__headline {
+  margin: 0;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.home__sub {
+  margin: 0;
+  color: $text-muted;
+  max-width: 36rem;
+  font-size: 1rem;
+}
+
+.home__layout {
+  @include container;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+
+  @media (min-width: 900px) {
+    grid-template-columns: minmax(240px, 280px) 1fr;
+    align-items: start;
+  }
+}
+
+.home__main {
+  min-width: 0;
+}
+
+.home__count {
+  margin: 0 0 1rem;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.home__empty {
+  color: $text-muted;
+  padding: 2rem;
+  text-align: center;
+  background: $bg;
+  border-radius: $radius;
+  border: 1px dashed $border;
+}
+
+.home__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem 1.25rem;
+}

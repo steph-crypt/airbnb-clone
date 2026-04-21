@@ -1,0 +1,83 @@
+@use '../styles/variables' as *;
+
+.site-header {
+  background: $bg;
+  border-bottom: 1px solid $border;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-header__inner {
+  @include container;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 4rem;
+  gap: 1rem;
+}
+
+.site-header__logo {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: $brand;
+}
+
+.site-header__logo-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.site-header__nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+
+  a {
+    color: $text;
+    font-weight: 500;
+    padding: 0.35rem 0.5rem;
+    border-radius: 8px;
+
+    &:hover {
+      background: $bg-soft;
+    }
+
+    &.active {
+      color: $brand;
+    }
+  }
+}
+
+.site-header__user {
+  font-size: 0.9rem;
+  color: $text-muted;
+}
+
+.site-header__btn {
+  border: 1px solid $border;
+  background: $bg;
+  padding: 0.5rem 1rem;
+  border-radius: $radius-pill;
+  font-weight: 600;
+  font-size: 0.9rem;
+
+  &:hover {
+    box-shadow: $shadow;
+  }
+}
+
+.site-header__btn--primary {
+  background: $brand;
+  color: #fff;
+  border-color: $brand;
+
+  &:hover {
+    background: $brand-dark;
+    border-color: $brand-dark;
+  }
+}

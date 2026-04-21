@@ -1,0 +1,93 @@
+@use '../styles/variables' as *;
+
+.confirm {
+  padding: 3rem 1.25rem 4rem;
+  text-align: center;
+}
+
+.confirm--empty {
+  @include container;
+  padding: 4rem 0;
+}
+
+.confirm__inner {
+  @include container;
+  max-width: 480px;
+}
+
+.confirm__badge {
+  width: 4rem;
+  height: 4rem;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: #00a699;
+  color: #fff;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.confirm__title {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+}
+
+.confirm__sub {
+  margin: 0 0 2rem;
+  color: $text-muted;
+  font-size: 0.95rem;
+}
+
+.confirm__card {
+  text-align: left;
+  background: $bg;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: $shadow;
+
+  h2 {
+    margin: 0 0 0.35rem;
+    font-size: 1.2rem;
+  }
+
+  p {
+    margin: 0.35rem 0;
+    font-size: 0.95rem;
+  }
+}
+
+.confirm__meta {
+  color: $text-muted;
+  font-size: 0.9rem !important;
+}
+
+.confirm__total {
+  margin-top: 1rem !important;
+  padding-top: 1rem;
+  border-top: 1px solid $border;
+}
+
+.confirm__btn {
+  padding: 0.65rem 1.25rem;
+  border: 1px solid $border;
+  background: $bg;
+  border-radius: $radius-pill;
+  font-weight: 600;
+
+  &:hover {
+    border-color: $brand;
+    color: $brand;
+  }
+}
+
+.confirm__footer {
+  margin: 1.5rem 0 0;
+
+  a {
+    color: $brand;
+    font-weight: 600;
+  }
+}
